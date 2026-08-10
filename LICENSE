@@ -1,0 +1,76 @@
+Academic Research Use License
+Version 1.0, 2026
+
+Copyright (c) 2026 The Authors. All rights reserved.
+
+1. Scope of Permission
+
+Permission is granted to individual researchers, students, and academic or
+non-profit research institutions to use this software and its accompanying
+documentation solely for non-commercial academic research and educational
+purposes, subject to the terms below.
+
+For those permitted purposes, users may execute the software and may make
+internal modifications necessary for their own research or educational work.
+Such modified copies must remain internal and are subject to the same terms as
+the original software.
+
+2. Restrictions
+
+Except with prior written permission from the copyright holders, users may not:
+
+(a) redistribute, publish, publicly host, sublicense, sell, rent, lease, or
+    otherwise transfer the software, in whole or in part, whether in source or
+    binary form;
+(b) redistribute or publish modified versions or derivative software;
+(c) use the software, or any substantial portion of it, for commercial,
+    revenue-generating, consulting, contract-research, or product-development
+    purposes;
+(d) incorporate the software into a commercial product, service, platform, or
+    software package; or
+(e) remove or alter copyright, license, attribution, or citation notices.
+
+No patent, trademark, trade-secret, or other intellectual-property rights are
+granted except for the limited software-use rights expressly stated above.
+
+3. Academic Attribution
+
+Any publication, presentation, thesis, dissertation, report, or other
+scholarly work that uses this software, its implementation, or the associated
+compressive-sensing FDTR methodology must cite:
+
+Haobo Yang, Zhenguo Zhu, Zhongnan Xie, Jinhong Du, Shuo Bai, Hong Guo,
+Te-Huan Liu, Ronggui Yang, and Xin Qian, "Thermal-property microscopy with
+compressive-sensing frequency-domain thermoreflectance," Physical Review
+Applied 24, 014033 (2025). DOI: 10.1103/jqgf-zgtq
+
+Citation metadata is also provided in CITATION.cff and CITATION.bib.
+
+4. Third-Party Materials
+
+This license applies only to software and documentation for which the copyright
+holders have authority to grant rights. Third-party packages, experimental
+data, figures, text, trademarks, and other externally owned materials remain
+subject to their respective licenses and rights.
+
+5. Commercial or Redistribution Permission
+
+Commercial use, redistribution, public hosting of modified versions, or other
+uses outside the permission granted above require separate prior written
+permission from the copyright holders.
+
+6. Disclaimer of Warranty and Limitation of Liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, ACCURACY, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY APPLICABLE LAW, THE AUTHORS AND COPYRIGHT HOLDERS SHALL NOT BE
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+7. Termination
+
+The permission granted under this license terminates automatically upon a
+material breach of these terms. Upon termination, use and distribution of the
+software must cease, except to the extent otherwise required by applicable law
+or separately authorized in writing by the copyright holders.

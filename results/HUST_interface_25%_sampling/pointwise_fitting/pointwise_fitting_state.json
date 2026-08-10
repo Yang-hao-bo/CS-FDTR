@@ -1,0 +1,93 @@
+{
+  "parameter_specs": [
+    {
+      "name": "G_after_layer_2",
+      "kind": "G",
+      "layer": 1,
+      "initial": 30000000.0,
+      "bounds": [
+        10000000.0,
+        100000000.0
+      ],
+      "transform": "log"
+    },
+    {
+      "name": "k_iso_layer_3",
+      "kind": "k_iso",
+      "layer": 2,
+      "initial": 140.0,
+      "bounds": [
+        10.0,
+        300.0
+      ],
+      "transform": "log"
+    }
+  ],
+  "fitting_settings": {
+    "min_valid_frequencies": 6,
+    "max_nfev": 40,
+    "library_points": 180,
+    "max_accepted_rmse_deg": null,
+    "max_fit_points": null,
+    "retry_failed_points": false,
+    "n_jobs": -2,
+    "parallel_start_method": "auto",
+    "parallel_chunksize": 1,
+    "limit_worker_threads": true,
+    "parallel_fallback_to_serial": true
+  },
+  "model_scalars": {
+    "TransducerLayer_No": 1,
+    "Mesh": 10,
+    "IntegrationBound": 7.0,
+    "bounds_override": {
+      "G_after_layer_2": [
+        10000000.0,
+        100000000.0
+      ],
+      "k_iso_layer_3": [
+        10.0,
+        300.0
+      ]
+    }
+  },
+  "image_shape": [
+    199,
+    199
+  ],
+  "signal_shape": [
+    199,
+    199,
+    6
+  ],
+  "history": [
+    {
+      "source_file": "/data/work/CS-FDTR-main-v0.4.15-stage1-stage2-matching-colorbar/CS-FDTR-main-v0.4.15/examples/HUST_interface_15%_sampling/HUST_interface_15%_sampling.mat",
+      "candidate_count": 5940,
+      "skipped_count": 0,
+      "attempted_count": 5940,
+      "new_success_count": 5940,
+      "cumulative_success_count": 5940,
+      "retry_failed_points": false,
+      "parallel_workers_used": 103,
+      "parallel_strategy": "parallel_pixel_optimization",
+      "parallel_start_method": "forkserver"
+    },
+    {
+      "source_file": "/data/work/CS-FDTR-main-v0.4.15-stage1-stage2-matching-colorbar/CS-FDTR-main-v0.4.15/examples/HUST_interface_25%_sampling/HUST_interface_25%_sampling.mat",
+      "candidate_count": 9900,
+      "skipped_count": 5940,
+      "attempted_count": 3960,
+      "new_success_count": 3960,
+      "cumulative_success_count": 9900,
+      "retry_failed_points": false,
+      "parallel_workers_used": 103,
+      "parallel_strategy": "parallel_pixel_optimization",
+      "parallel_start_method": "forkserver"
+    }
+  ],
+  "source_files": [
+    "/data/work/CS-FDTR-main-v0.4.15-stage1-stage2-matching-colorbar/CS-FDTR-main-v0.4.15/examples/HUST_interface_15%_sampling/HUST_interface_15%_sampling.mat",
+    "/data/work/CS-FDTR-main-v0.4.15-stage1-stage2-matching-colorbar/CS-FDTR-main-v0.4.15/examples/HUST_interface_25%_sampling/HUST_interface_25%_sampling.mat"
+  ]
+}

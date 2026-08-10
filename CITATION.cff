@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software in scholarly work, please cite the associated CS-FDTR publication below."
+title: "FDTR Two-Stage Workflow"
+type: software
+version: 0.4.8
+authors:
+  - name: "FDTR Two-Stage Workflow contributors"
+preferred-citation:
+  type: article
+  title: "Thermal-property microscopy with compressive-sensing frequency-domain thermoreflectance"
+  authors:
+    - given-names: Haobo
+      family-names: Yang
+    - given-names: Zhenguo
+      family-names: Zhu
+    - given-names: Zhongnan
+      family-names: Xie
+    - given-names: Jinhong
+      family-names: Du
+    - given-names: Shuo
+      family-names: Bai
+    - given-names: Hong
+      family-names: Guo
+    - given-names: Te-Huan
+      family-names: Liu
+    - given-names: Ronggui
+      family-names: Yang
+    - given-names: Xin
+      family-names: Qian
+  journal: "Physical Review Applied"
+  volume: "24"
+  year: 2025
+  doi: "10.1103/jqgf-zgtq"
