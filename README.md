@@ -146,6 +146,10 @@ Scholarly work using this software, its implementation, or the associated compre
 
 Citation metadata is provided in `CITATION.cff` and `CITATION.bib`.
 
+## Update information 
+
+CS-FDTR_V2.1 introduces two main computational improvements. First, the FDTR signal inversion is implemented in Python with parallel pixel-wise fitting, allowing independent spatial measurement points to be processed simultaneously across multiple CPU cores. This substantially accelerates the extraction of local thermal properties than using with Matlab, particularly for large-area thermal-property maps and incremental measurements with thousands of sampled pixels. Second, the compressed-sensing reconstruction is implemented using a DCT-FISTA solver. The thermal-property image is represented sparsely in the discrete cosine transform (DCT) domain, while FISTA efficiently solves the corresponding L1-regularized optimization problem through iterative gradient and soft-thresholding steps. Compared with more general-purpose optimization approaches, DCT-FISTA requires only fast DCT/IDCT operations, has low memory overhead, provides efficient convergence for large two-dimensional images, and makes the reconstruction workflow easier to reproduce and extend.
+
 ## License and usage rights
 
 This software is provided under the custom **Academic Research Use License** in `LICENSE`.
