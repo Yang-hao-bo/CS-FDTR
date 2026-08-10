@@ -51,10 +51,6 @@ results/HUST_interface_15%_sampling/
 results/HUST_interface_25%_sampling/
 ```
 
-A direct 15%/25% reconstruction comparison is included at:
-
-![15% and 25% reconstruction comparison](results/G_after_layer_2_15_vs_25_comparison.png)
-
 Each result directory contains `pointwise_fitting/`, `cs_reconstruction/`, and `processing_summary.json`. The 25% Stage-1 run is incremental: the first 5,940 already processed pixels are skipped and only the 3,960 newly added pixels are fitted.
 
 The numerical model parameters are demonstration values and must be replaced for quantitative analysis of another sample.
