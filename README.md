@@ -1,4 +1,4 @@
-# FDTR Two-Stage Thermal-Property Mapping
+# CS-FDTR Two-Stage Thermal-Property Mapping
 
 A compact Python/Jupyter implementation of a two-stage workflow for thermal-property microscopy using frequency-domain thermoreflectance with compressive sensing (CS-FDTR):
 
