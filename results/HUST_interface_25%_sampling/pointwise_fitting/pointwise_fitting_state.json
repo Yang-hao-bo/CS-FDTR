@@ -62,7 +62,7 @@
   ],
   "history": [
     {
-      "source_file": "/data/work/CS-FDTR-main-v0.4.15-stage1-stage2-matching-colorbar/CS-FDTR-main-v0.4.15/examples/HUST_interface_15%_sampling/HUST_interface_15%_sampling.mat",
+      "source_file": "/data/work/CS-FDTR_V2.0-main (1)/CS-FDTR_V2.0-main/examples/HUST_interface_15%_sampling/HUST_interface_15%_sampling.mat",
       "candidate_count": 5940,
       "skipped_count": 0,
       "attempted_count": 5940,
@@ -74,20 +74,20 @@
       "parallel_start_method": "forkserver"
     },
     {
-      "source_file": "/data/work/CS-FDTR-main-v0.4.15-stage1-stage2-matching-colorbar/CS-FDTR-main-v0.4.15/examples/HUST_interface_25%_sampling/HUST_interface_25%_sampling.mat",
+      "source_file": "/data/work/CS-FDTR_V2.0-main (1)/CS-FDTR_V2.0-main/examples/HUST_interface_25%_sampling/HUST_interface_25%_sampling.mat",
       "candidate_count": 9900,
       "skipped_count": 5940,
       "attempted_count": 3960,
       "new_success_count": 3960,
       "cumulative_success_count": 9900,
-      "retry_failed_points": false,
+      "retry_failed_points": true,
       "parallel_workers_used": 103,
       "parallel_strategy": "parallel_pixel_optimization",
       "parallel_start_method": "forkserver"
     }
   ],
   "source_files": [
-    "/data/work/CS-FDTR-main-v0.4.15-stage1-stage2-matching-colorbar/CS-FDTR-main-v0.4.15/examples/HUST_interface_15%_sampling/HUST_interface_15%_sampling.mat",
-    "/data/work/CS-FDTR-main-v0.4.15-stage1-stage2-matching-colorbar/CS-FDTR-main-v0.4.15/examples/HUST_interface_25%_sampling/HUST_interface_25%_sampling.mat"
+    "/data/work/CS-FDTR_V2.0-main (1)/CS-FDTR_V2.0-main/examples/HUST_interface_15%_sampling/HUST_interface_15%_sampling.mat",
+    "/data/work/CS-FDTR_V2.0-main (1)/CS-FDTR_V2.0-main/examples/HUST_interface_25%_sampling/HUST_interface_25%_sampling.mat"
   ]
 }
