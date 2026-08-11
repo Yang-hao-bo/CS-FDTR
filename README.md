@@ -1,6 +1,6 @@
 # CS-FDTR Thermal-Property Mapping
 
-A compact Python/Jupyter implementation of a two-stage workflow for thermal-property microscopy using frequency-domain thermoreflectance with compressive sensing (CS-FDTR):
+A compact Python/Jupyter implementation of a workflow for thermal-property microscopy using frequency-domain thermoreflectance with compressive sensing (CS-FDTR):
 
 1. **Pointwise FDTR fitting** converts sparse multi-frequency phase measurements into sparse thermal-property maps.
 2. **DCT-FISTA reconstruction** reconstructs full thermal-property maps from the fitted sparse measurements.
@@ -10,7 +10,7 @@ The repository contains the core code, two runnable notebooks, and two compact H
 ## Repository structure
 
 ```text
-fdtr-two-stage-workflow/
+CS--fdtr--workflow/
 ├── workflow/
 │   ├── __init__.py
 │   ├── pointwise_fitting.py
